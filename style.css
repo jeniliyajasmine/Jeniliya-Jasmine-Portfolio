@@ -1,0 +1,142 @@
+/* General */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #fdfcff;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  background: linear-gradient(135deg, #cdb4db, #ffc8dd, #bde0fe);
+  color: #fff;
+  padding: 2rem 1rem;
+  border-bottom: 5px solid #ffafcc;
+}
+
+section {
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Section Titles */
+h2 {
+  margin-bottom: 1rem;
+  color: #6a4c93;
+  font-size: 1.1rem; /* About Me & My Passions same size */
+}
+
+/* About Section */
+#about {
+  background: #f3e8ff;
+  margin: 1rem;
+  border-radius: 15px;
+  padding: 2rem;
+}
+
+.typing {
+  font-size: 1.1rem;
+  font-family: "Courier New", monospace;
+  color: #333;
+  white-space: pre-line;
+  min-height: 100px;
+  text-align: left;
+  max-width: 1000px;
+  margin: 1rem auto;
+}
+
+/* Cards Layout */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+  justify-items: center;
+  align-items: start;
+}
+
+.card-container .card:nth-child(4) {
+  grid-column: 2; /* center the 4th card below the first row */
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 1.2rem 1rem; /* reduced padding to minimize empty space */
+  width: 240px; /* slightly bigger, fits well in grid */
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.card h3 {
+  margin-bottom: 0.4rem;
+  font-size: 1.4rem; /* slightly bigger than before, smaller than section titles */
+}
+
+.card p {
+  font-size: 1.3rem; /* slightly bigger description text */
+  line-height: 1.4;
+}
+
+.card.active {
+  box-shadow: 0 0 25px 8px rgba(255, 105, 180, 0.6);
+  transform: translateY(-5px);
+}
+
+/* Gallery */
+.gallery {
+  margin-top: 2rem;
+  display: none;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.gallery.show {
+  display: flex;
+}
+
+.gallery img {
+  max-width: 250px; /* keeps images at a neat size */
+  height: auto; /* avoids compression */
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.6s forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Contact Section */
+#contact {
+  background: #ffe5ec;
+  margin: 2rem 1rem;
+  border-radius: 15px;
+  padding: 1rem;
+}
+
+#contact h2 {
+  font-size: 0.75rem; /* slightly smaller than section titles */
+  margin-bottom: 0.5rem;
+}
+
+#contact p,
+#contact a {
+  font-size: 0.65rem; /* readable email & follow text */
+}
+
+/* Footer */
+footer {
+  background: #ffafcc;
+  color: #fff;
+  text-align: center;
+  padding: 0.5rem;
+  font-size: 0.65rem; /* readable © text */
+  margin-top: 2rem;
+}
